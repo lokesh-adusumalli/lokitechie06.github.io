@@ -319,6 +319,10 @@ body::before {
 .tag-data   { background: rgba(0,255,136,.07);  color: var(--green-d);}
 .tag-devops { background: rgba(248,113,113,.08);color: var(--red);    }
 .tag-tool   { background: rgba(251,191,36,.08); color: var(--yellow); }
+.tag-voice  { background: rgba(244,114,182,.1); color: #f9a8d4; }
+.tag-ai     { background: rgba(96,165,250,.1);  color: #93c5fd; }
+.tag-builder{ background: rgba(0,212,255,.08);  color: var(--cyan);   }
+.tag-substack { background: transparent; color: var(--text-dim); border: 1px solid var(--border); text-transform: none; letter-spacing: 0.02em; }
 
 .post-title {
   font-family: var(--sans); font-weight: 700;
