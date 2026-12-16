@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="{% if page.description %}{{ page.description | escape }}{% else %}{{ site.description | escape }}{% endif %}" />
+  <meta name="author" content="{{ site.author }}" />
+  <title>{% if page.title %}{{ page.title | escape }} — {% endif %}SoleTechie</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23080b0f'/><text y='24' x='4' font-size='22' font-family='monospace' fill='%2300ff88'>S</text></svg>" />
+  <link rel="stylesheet" href="/css/main.css" />
+</head>
+<body>
+
+<nav class="nav">
+  <a href="/" class="nav-logo">sole<span class="accent">.</span>techie</a>
+  <ul class="nav-links">
+    <li><a href="/#projects">Projects</a></li>
+    <li><a href="/notes/">Notes</a></li>
+    <li><a href="/#certs">Certs</a></li>
+    <li><a href="/#about">About</a></li>
+    <li><a href="https://thestackarchitect.substack.com" target="_blank" rel="noopener">Newsletter ↗</a></li>
+  </ul>
+  <div class="nav-badge">
+    <span class="nav-badge-dot"></span>
+    <span>projects &amp; builds</span>
+  </div>
+</nav>
+
+{{ content }}
+
+<footer>
+  <div class="footer">
+    <span class="footer-logo">sole<span class="accent">.</span>techie</span>
+    <span class="footer-copy">Projects and build notes</span>
+    <span>© {{ site.time | date: "%Y" }} Lokesh Adusumalli</span>
+  </div>
+</footer>
+
+<script src="/js/main.js"></script>
+</body>
+</html>

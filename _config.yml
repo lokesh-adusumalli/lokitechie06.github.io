@@ -1,0 +1,15 @@
+title: SoleTechie
+description: Projects and build notes by Lokesh Adusumalli.
+url: https://www.soletechie.com
+author: Lokesh Adusumalli
+timezone: America/New_York
+permalink: /notes/:year/:month/:day/:title/
+markdown: kramdown
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: note
+exclude:
+  - README.md

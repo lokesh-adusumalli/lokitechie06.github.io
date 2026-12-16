@@ -1,0 +1,34 @@
+---
+layout: base
+title: Notes
+description: Field notes, single numbers and build logs from current projects.
+---
+<div class="page-body">
+  <div class="container">
+
+    <header class="blog-hero">
+      <div class="blog-hero-tag">// notes</div>
+      <h1>Notes</h1>
+      <p>Field notes, single numbers and build logs from the projects on this site. Essays are in the newsletter.</p>
+    </header>
+
+    <div class="all-posts" style="margin:2rem 0 5rem;">
+      {% if site.posts.size == 0 %}
+      <p style="color:var(--text-dim); font-size:.9rem;">The first notes arrive in January 2027.</p>
+      {% endif %}
+      {% for post in site.posts %}
+      <a class="list-card" href="{{ post.url }}">
+        <div>
+          <div class="list-card-title">{{ post.title | escape }}</div>
+          <div class="list-card-meta">
+            <span>{{ post.date | date: "%b %-d, %Y" }}</span>
+            {% if post.format %}<span class="post-tag {% assign f = post.format | downcase %}{% if f == "field note" %}tag-devops{% elsif f == "one number" %}tag-data{% elsif f == "build log" %}tag-tool{% else %}tag-cloud{% endif %}">{{ post.format | escape }}</span>{% endif %}
+          </div>
+        </div>
+        <span class="list-card-arrow">→</span>
+      </a>
+      {% endfor %}
+    </div>
+
+  </div>
+</div>
