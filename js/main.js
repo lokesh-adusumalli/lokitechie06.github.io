@@ -73,24 +73,6 @@
     });
   }
 
-  /* ── Skill bars: trigger fill on visibility ── */
-  function initSkillBars() {
-    const bars = document.querySelectorAll('.bar-fill');
-    if (!bars.length) return;
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach(e => {
-        if (e.isIntersecting) {
-          e.target.style.animationPlayState = 'running';
-          io.unobserve(e.target);
-        }
-      });
-    }, { threshold: 0.3 });
-    bars.forEach(bar => {
-      bar.style.animationPlayState = 'paused';
-      io.observe(bar);
-    });
-  }
-
   /* ── Copy code blocks ── */
   function initCodeCopy() {
     document.querySelectorAll('pre').forEach(pre => {
@@ -122,7 +104,6 @@
     initNavHighlight();
     initBlogFilter();
     initTypewriter();
-    initSkillBars();
     initCodeCopy();
   });
 

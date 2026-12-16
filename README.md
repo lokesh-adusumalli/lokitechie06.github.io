@@ -47,8 +47,7 @@ soletechie-site/
 - [ ] Update your real name in About → `about-name`
 - [ ] Update LinkedIn URL in About links
 - [ ] Update certifications to match your actual certs (names, years, exam codes)
-- [ ] Update skill bar percentages to honest values
-- [ ] Replace patent/project descriptions with your real work
+- [ ] Replace project descriptions with your real work
 - [ ] Update `nav-badge` text if "actively posting" doesn't fit your cadence
 - [ ] Add Google Analytics or Plausible if you want traffic stats
 

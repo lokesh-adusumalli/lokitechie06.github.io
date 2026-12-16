@@ -362,7 +362,6 @@ body::before {
   width: 44px; height: 44px; border-radius: 8px;
   display: flex; align-items: center; justify-content: center; font-size: 1.1rem; flex-shrink: 0;
 }
-.pi-patent  { background: rgba(167,139,250,.1); }
 .pi-build   { background: rgba(0,212,255,.08);  }
 .pi-research{ background: rgba(0,255,136,.07);  }
 .pi-data    { background: rgba(251,146,60,.08); }
@@ -427,31 +426,6 @@ body::before {
 .cert-wip::before { content: '⟳ '; }
 .cert-plan { color: var(--text-dim); }
 .cert-plan::before { content: '◯ '; }
-
-/* ── SKILLS ── */
-.skills-wrapper {
-  display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 0.9rem;
-}
-.skill-group {
-  background: var(--bg2); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 1.2rem;
-}
-.skill-group-label {
-  font-size: 0.75rem; color: var(--green); text-transform: uppercase; letter-spacing: 0.1em;
-  margin-bottom: 1rem; display: flex; align-items: center; gap: 0.4rem;
-}
-.skill-group-label::before { content: '//'; color: var(--text-dim); }
-
-.skill-bars { display: flex; flex-direction: column; gap: 0.6rem; }
-.skill-row  { display: flex; align-items: center; gap: 0.75rem; }
-.skill-label{ font-size: 0.78rem; color: var(--text); width: 116px; flex-shrink: 0; }
-.bar-track  { flex: 1; height: 4px; background: var(--surface2); border-radius: 2px; overflow: hidden; }
-.bar-fill   {
-  height: 100%; border-radius: 2px;
-  background: linear-gradient(90deg, var(--green-d), var(--cyan));
-  animation: barIn 1.1s cubic-bezier(.22,1,.36,1) both;
-}
-@keyframes barIn { from { width: 0 !important; } }
-.skill-pct  { font-size: 0.7rem; color: var(--text-dim); width: 30px; text-align: right; flex-shrink: 0; }
 
 /* ── ABOUT ── */
 .about-grid {

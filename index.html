@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="SoleTechie — ETL, big data, and cloud architecture across AWS, GCP & Azure. Deep dives, projects, patents, and certifications." />
-  <title>SoleTechie</title>
+  <meta name="description" content="SoleTechie — projects by Lokesh Adusumalli in data infrastructure, cloud architecture and contact center systems across AWS, GCP and Azure." />
+  <title>SoleTechie — Projects</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23080b0f'/><text y='24' x='4' font-size='22' font-family='monospace' fill='%2300ff88'>S</text></svg>" />
   <link rel="stylesheet" href="css/main.css" />
 </head>
@@ -14,14 +14,14 @@
 <nav class="nav">
   <a href="index.html" class="nav-logo">sole<span class="accent">.</span>techie</a>
   <ul class="nav-links">
-    <li><a href="#blog">Blog</a></li>
     <li><a href="#projects">Projects</a></li>
     <li><a href="#certs">Certs</a></li>
     <li><a href="#about">About</a></li>
+    <li><a href="https://thestackarchitect.substack.com" target="_blank" rel="noopener">Newsletter ↗</a></li>
   </ul>
   <div class="nav-badge">
     <span class="nav-badge-dot"></span>
-    <span>actively posting</span>
+    <span>projects &amp; builds</span>
   </div>
 </nav>
 
@@ -37,7 +37,7 @@
       <h1>Data infra,<br/>cloud systems &<br/><em>real outcomes</em></h1>
 
       <p class="hero-desc">
-        10+ years building large-scale <strong>data infrastructure</strong> and <strong>cloud platforms</strong>
+        More than 11 years building large-scale <strong>data infrastructure</strong> and <strong>cloud platforms</strong>
         across healthcare, fintech, banking, and insurance — with deep expertise in
         Amazon Connect, PCI-DSS/HIPAA compliance, and AI/ML integration.
       </p>
@@ -56,8 +56,8 @@
       </div>
 
       <div class="hero-actions">
-        <a href="#blog" class="btn btn-primary">→ Read the Blog</a>
-        <a href="blog/index.html" class="btn btn-outline">All Posts</a>
+        <a href="#projects" class="btn btn-primary">→ View Projects</a>
+        <a href="https://lokeshadusumalli.com" class="btn btn-outline">Research Profile</a>
       </div>
     </div>
 
@@ -72,7 +72,7 @@
       <div class="term-body">
         <span class="tl tw-line"><span class="tp">❯ </span><span class="tc">whoami</span></span>
         <span class="tl tw-line"><span class="to">Lokesh Adusumalli · Sr. Staff Engineer</span></span>
-        <span class="tl tw-line"><span class="td"># Cary, NC · RTP · 10+ yrs experience</span></span>
+        <span class="tl tw-line"><span class="td"># Cary, NC · RTP · 11+ yrs experience</span></span>
         <span class="tl">&nbsp;</span>
         <span class="tl tw-line"><span class="tp">❯ </span><span class="tc">cat expertise.yml</span></span>
         <span class="tl tw-line"><span class="td">domains:</span></span>
@@ -83,10 +83,9 @@
         <span class="tl tw-line"><span class="td">industries: healthcare · fintech · banking · insurance</span></span>
         <span class="tl tw-line"><span class="td">iac: terraform</span></span>
         <span class="tl">&nbsp;</span>
-        <span class="tl tw-line"><span class="tp">❯ </span><span class="tc">git log --oneline -3</span></span>
-        <span class="tl tw-line"><span class="tw">f7e21b9</span><span class="td"> Notes: don't ship skills without evals</span></span>
-        <span class="tl tw-line"><span class="tw">b40c6e3</span><span class="td"> All about voice detection</span></span>
-        <span class="tl tw-line"><span class="tw">9d15a2f</span><span class="td"> The Voice Stack, parts 1–3</span></span>
+        <span class="tl tw-line"><span class="tp">❯ </span><span class="tc">ls projects/</span></span>
+        <span class="tl tw-line"><span class="tw">etl-framework</span><span class="td">&nbsp;&nbsp;connect-analytics</span></span>
+        <span class="tl tw-line"><span class="tw">cost-attribution</span><span class="td">&nbsp;&nbsp;terraform-modules</span></span>
         <span class="tl">&nbsp;</span>
         <span class="tl"><span class="tp">❯ </span><span class="tcursor"></span></span>
       </div>
@@ -95,138 +94,12 @@
   </div>
 </section>
 
-<!-- BLOG -->
-<section id="blog" class="section">
-  <div class="container">
-    <div class="sec-head reveal">
-      <span class="sec-num">01</span>
-      <h2 class="sec-title">Articles & Deep Dives</h2>
-      <div class="sec-line"></div>
-    </div>
-
-    <div class="posts-grid">
-
-      <a href="https://thestackarchitect.substack.com/p/notes-from-dont-ship-skills-without" target="_blank" rel="noopener" class="post-card featured reveal">
-        <div class="post-body">
-          <div class="featured-label">Latest Post</div>
-          <div class="post-meta">
-            <span class="post-date">Aug 05, 2026</span>
-            <span class="post-tag tag-ai">AI</span>
-            <span class="post-tag tag-substack">↗ Substack</span>
-          </div>
-          <div class="post-title">Notes: Don’t Ship Skills Without Evals</div>
-          <p class="post-excerpt">Takeaways from Philipp Schmid’s talk — write 5 real cases, strip no-ops, run ablation tests, and 10 best practices for evaluating agent skills (plus how DeepMind gates skill PRs on measured lift).</p>
-          <div class="post-footer">
-            <span>2 min read</span>
-            <span class="post-read">read on Substack ↗</span>
-          </div>
-        </div>
-        <div class="post-glyph">
-          <svg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <circle cx="50" cy="50" r="44" fill="none" stroke="rgba(0,255,136,.08)" stroke-width="1"/>
-            <circle cx="50" cy="50" r="30" fill="none" stroke="rgba(0,255,136,.12)" stroke-width="1"/>
-            <circle cx="50" cy="50" r="16" fill="none" stroke="rgba(0,255,136,.2)" stroke-width="1"/>
-            <circle cx="50" cy="50" r="4"  fill="rgba(0,255,136,.6)"/>
-            <line x1="50" y1="6"  x2="50" y2="22" stroke="rgba(0,212,255,.35)" stroke-width="1.5"/>
-            <line x1="50" y1="78" x2="50" y2="94" stroke="rgba(0,212,255,.35)" stroke-width="1.5"/>
-            <line x1="6"  y1="50" x2="22" y2="50" stroke="rgba(0,212,255,.35)" stroke-width="1.5"/>
-            <line x1="78" y1="50" x2="94" y2="50" stroke="rgba(0,212,255,.35)" stroke-width="1.5"/>
-            <circle cx="50" cy="6"  r="2.5" fill="rgba(0,212,255,.6)"/>
-            <circle cx="50" cy="94" r="2.5" fill="rgba(0,212,255,.6)"/>
-            <circle cx="6"  cy="50" r="2.5" fill="rgba(0,212,255,.6)"/>
-            <circle cx="94" cy="50" r="2.5" fill="rgba(0,212,255,.6)"/>
-          </svg>
-        </div>
-      </a>
-
-      <a href="https://thestackarchitect.substack.com/p/all-about-voice-detection" target="_blank" rel="noopener" class="post-card reveal">
-        <div class="post-meta">
-          <span class="post-date">Jul 25, 2026</span>
-            <span class="post-tag tag-voice">Voice</span>
-            <span class="post-tag tag-ai">AI</span>
-          <span class="post-tag tag-substack">↗ Substack</span>
-        </div>
-        <div class="post-title">All About Voice Detection</div>
-        <p class="post-excerpt">Authentication vs. deepfake detection — how voice-clone fraud actually happens, the scale of the losses, the five-layer detection stack, and how contact center platforms are responding.</p>
-        <div class="post-footer">
-          <span>6 min read</span>
-          <span class="post-read">read on Substack ↗</span>
-        </div>
-      </a>
-
-      <a href="https://thestackarchitect.substack.com/p/how-do-machines-hear-us" target="_blank" rel="noopener" class="post-card reveal">
-        <div class="post-meta">
-          <span class="post-date">Jul 25, 2026</span>
-            <span class="post-tag tag-voice">Voice</span>
-          <span class="post-tag tag-substack">↗ Substack</span>
-        </div>
-        <div class="post-title">How Do Machines Hear Us?</div>
-        <p class="post-excerpt">Recognizers slice audio into fingerprints, match them against learned prototypes by dot product, and drift into errors when reality moves off the manifold — while softmax keeps them sounding sure.</p>
-        <div class="post-footer">
-          <span>3 min read</span>
-          <span class="post-read">read on Substack ↗</span>
-        </div>
-      </a>
-
-      <a href="https://thestackarchitect.substack.com/p/the-voice-stack-part-3-follow-the" target="_blank" rel="noopener" class="post-card reveal">
-        <div class="post-meta">
-          <span class="post-date">May 26, 2026</span>
-            <span class="post-tag tag-voice">Voice</span>
-            <span class="post-tag tag-ai">AI</span>
-          <span class="post-tag tag-substack">↗ Substack</span>
-        </div>
-        <div class="post-title">The Voice Stack (Part 3): Follow the Money</div>
-        <p class="post-excerpt">8 VC firms, billions of dollars, one category. What the capital flows reveal about where voice AI value will land — and which layers nobody is funding yet.</p>
-        <div class="post-footer">
-          <span>9 min read</span>
-          <span class="post-read">read on Substack ↗</span>
-        </div>
-      </a>
-
-      <a href="https://thestackarchitect.substack.com/p/the-voice-stack-part-2-whos-building" target="_blank" rel="noopener" class="post-card reveal">
-        <div class="post-meta">
-          <span class="post-date">May 26, 2026</span>
-            <span class="post-tag tag-voice">Voice</span>
-            <span class="post-tag tag-ai">AI</span>
-          <span class="post-tag tag-substack">↗ Substack</span>
-        </div>
-        <div class="post-title">The Voice Stack (Part 2): Who’s Building the Stack?</div>
-        <p class="post-excerpt">A layer-by-layer breakdown of every major player — foundation models, real-time infra, vertical agents, and QA — what they actually do, how they differentiate, and who’s winning.</p>
-        <div class="post-footer">
-          <span>14 min read</span>
-          <span class="post-read">read on Substack ↗</span>
-        </div>
-      </a>
-
-      <a href="https://thestackarchitect.substack.com/p/the-voice-stack-part-1-the-21b-wake" target="_blank" rel="noopener" class="post-card reveal">
-        <div class="post-meta">
-          <span class="post-date">May 26, 2026</span>
-            <span class="post-tag tag-voice">Voice</span>
-            <span class="post-tag tag-ai">AI</span>
-          <span class="post-tag tag-substack">↗ Substack</span>
-        </div>
-        <div class="post-title">The Voice Stack (Part 1): The $2.1B Wake-Up Call</div>
-        <p class="post-excerpt">Why voice AI is the biggest platform shift since mobile — what changed in 2024, the four-layer stack, and why “just add voice” is a trap.</p>
-        <div class="post-footer">
-          <span>5 min read</span>
-          <span class="post-read">read on Substack ↗</span>
-        </div>
-      </a>
-
-    </div>
-
-    <div style="text-align:center; margin-top:2.5rem;" class="reveal">
-      <a href="blog/index.html" class="btn btn-outline">View all posts →</a>
-    </div>
-  </div>
-</section>
-
 <!-- PROJECTS -->
 <section id="projects" class="section">
   <div class="container">
     <div class="sec-head reveal">
-      <span class="sec-num">02</span>
-      <h2 class="sec-title">Projects & Research</h2>
+      <span class="sec-num">01</span>
+      <h2 class="sec-title">Projects</h2>
       <div class="sec-line"></div>
     </div>
 
@@ -252,7 +125,7 @@
         <div class="proj-icon pi-data">📊</div>
         <div>
           <div class="proj-name">Amazon Connect Analytics Dashboard</div>
-          <div class="proj-desc">Full CTR pipeline from Kinesis → Firehose → S3 → Athena, with a QuickSight dashboard surfacing real-time contact center KPIs — agent metrics, queue performance, and SLA tracking. Documented in the blog.</div>
+          <div class="proj-desc">Full CTR pipeline from Kinesis → Firehose → S3 → Athena, with a QuickSight dashboard surfacing real-time contact center KPIs — agent metrics, queue performance, and SLA tracking.</div>
           <div class="proj-tags">
             <span class="proj-tag">AWS Connect</span>
             <span class="proj-tag">QuickSight</span>
@@ -283,7 +156,7 @@
         <div class="proj-icon pi-build">🏗️</div>
         <div>
           <div class="proj-name">Terraform Module Library</div>
-          <div class="proj-desc">A collection of battle-tested, enterprise-grade Terraform modules covering networking, compute, data, and observability layers — built to the encapsulation and privilege boundary principles covered in the blog.</div>
+          <div class="proj-desc">A collection of battle-tested, enterprise-grade Terraform modules covering networking, compute, data, and observability layers — built to the encapsulation and privilege boundary principles.</div>
           <div class="proj-tags">
             <span class="proj-tag">Terraform</span>
             <span class="proj-tag">AWS VPC</span>
@@ -299,12 +172,12 @@
   </div>
 </section>
 
-<!-- CERTIFICATIONS & SKILLS -->
+<!-- CERTIFICATIONS -->
 <section id="certs" class="section">
   <div class="container">
     <div class="sec-head reveal">
-      <span class="sec-num">03</span>
-      <h2 class="sec-title">Certifications & Skills</h2>
+      <span class="sec-num">02</span>
+      <h2 class="sec-title">Certifications</h2>
       <div class="sec-line"></div>
     </div>
 
@@ -330,34 +203,6 @@
         <div class="cert-foot"><span> Apr 2023 </span><span class="cert-ok">Verified</span></div>
       </div>
     </div>
-
-    <div class="skills-wrapper">
-      <div class="skill-group reveal">
-        <div class="skill-group-label">Cloud Platforms</div>
-        <div class="skill-bars">
-          <div class="skill-row"><span class="skill-label">AWS</span><div class="bar-track"><div class="bar-fill" style="width:92%"></div></div><span class="skill-pct">92%</span></div>
-          <div class="skill-row"><span class="skill-label">Azure</span><div class="bar-track"><div class="bar-fill" style="width:76%"></div></div><span class="skill-pct">76%</span></div>
-          <div class="skill-row"><span class="skill-label">GCP</span><div class="bar-track"><div class="bar-fill" style="width:65%"></div></div><span class="skill-pct">65%</span></div>
-        </div>
-      </div>
-      <div class="skill-group reveal">
-        <div class="skill-group-label">Data Engineering</div>
-        <div class="skill-bars">
-          <div class="skill-row"><span class="skill-label">ETL / Pipelines</span><div class="bar-track"><div class="bar-fill" style="width:91%"></div></div><span class="skill-pct">91%</span></div>
-          <div class="skill-row"><span class="skill-label">Spark / EMR</span><div class="bar-track"><div class="bar-fill" style="width:83%"></div></div><span class="skill-pct">83%</span></div>
-          <div class="skill-row"><span class="skill-label">Databricks</span><div class="bar-track"><div class="bar-fill" style="width:70%"></div></div><span class="skill-pct">70%</span></div>
-        </div>
-      </div>
-      <div class="skill-group reveal">
-        <div class="skill-group-label">Infrastructure & Code</div>
-        <div class="skill-bars">
-          <div class="skill-row"><span class="skill-label">Terraform</span><div class="bar-track"><div class="bar-fill" style="width:88%"></div></div><span class="skill-pct">88%</span></div>
-          <div class="skill-row"><span class="skill-label">Python</span><div class="bar-track"><div class="bar-fill" style="width:86%"></div></div><span class="skill-pct">86%</span></div>
-          <div class="skill-row"><span class="skill-label">CI/CD (GitLab)</span><div class="bar-track"><div class="bar-fill" style="width:80%"></div></div><span class="skill-pct">80%</span></div>
-          <div class="skill-row"><span class="skill-label">Docker</span><div class="bar-track"><div class="bar-fill" style="width:73%"></div></div><span class="skill-pct">73%</span></div>
-        </div>
-      </div>
-    </div>
   </div>
 </section>
 
@@ -365,7 +210,7 @@
 <section id="about" class="section">
   <div class="container">
     <div class="sec-head reveal">
-      <span class="sec-num">04</span>
+      <span class="sec-num">03</span>
       <h2 class="sec-title">About Me</h2>
       <div class="sec-line"></div>
     </div>
@@ -385,7 +230,7 @@
           </div>
           <div class="about-status-row">
             <span class="about-status-key">exp:</span>
-            <span class="about-status-val">10+ years</span>
+            <span class="about-status-val">11+ years</span>
           </div>
           <div class="about-status-row">
             <span class="about-status-key">focus:</span>
@@ -393,7 +238,7 @@
           </div>
           <div class="about-status-row">
             <span class="about-status-key">writing:</span>
-            <span class="about-status-val">soletechie.com</span>
+            <span class="about-status-val">The Stack Architect</span>
           </div>
         </div>
       </div>
@@ -402,16 +247,15 @@
         <div class="about-name">Lokesh Adusumalli</div>
         <div class="about-role">// Sr. Staff Engineer · Cloud Architect · Data Infrastructure</div>
         <div class="about-bio">
-          <p>Senior Staff Engineer with 10+ years building large-scale data infrastructure across healthcare, fintech, banking, and insurance. I specialize in cloud architecture, ETL systems, and contact center platforms — with a focus on delivering outcomes that actually move the needle, not just shipping code.</p>
+          <p>Senior Staff Engineer with more than 11 years of experience building large-scale data infrastructure across healthcare, fintech, banking, and insurance. I specialize in cloud architecture, ETL systems, and contact center platforms — with a focus on delivering outcomes that actually move the needle, not just shipping code.</p>
           <p>Beyond the technical work, I'm invested in growing engineering teams — mentoring engineers, raising the bar on architectural thinking, and helping organizations make better decisions with their data. Research and continuous learning are non-negotiable parts of how I operate.</p>
-          <p>This site is where I write about the work: deep dives into AWS and multi-cloud architecture, IaC patterns, data engineering at scale, and whatever I'm actively researching or building. If something took me time to figure out, it probably belongs here.</p>
+          <p>This site collects the projects I build and maintain. My writing is published in The Stack Architect newsletter, and my research profile is at lokeshadusumalli.com.</p>
         </div>
         <div class="about-links">
-          <a href="https://www.soletechie.com" class="about-link">🌐 Old Blog</a>
-          <a href="https://github.com/soletechie1" class="about-link">⚡ GitHub</a>
-          <a href="https://gitlab.com/soletechie" class="about-link">🦊 GitLab</a>
-          <a href="#" class="about-link">💼 LinkedIn</a>
-          <a href="mailto:hello@soletechie.com" class="about-link">✉ Email</a>
+          <a href="https://lokeshadusumalli.com" class="about-link">🌐 Research Profile</a>
+          <a href="https://github.com/lokesh-adusumalli" class="about-link">⚡ GitHub</a>
+          <a href="https://thestackarchitect.substack.com" class="about-link">📰 Newsletter</a>
+          <a href="mailto:lokesh@lokeshadusumalli.com" class="about-link">✉ Email</a>
         </div>
       </div>
 
