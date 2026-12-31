@@ -9,6 +9,10 @@ Source for soletechie.com, a projects site by Lokesh Adusumalli. Hosted on GitHu
 - `js/main.js`: scroll reveal and small interactions
 - `CNAME`: the custom domain
 
+- `us-job-map/`: the US job map, a self-contained static app at soletechie.com/us-job-map. To move it later, copy the folder to its own repository and leave a redirect here.
+
+  Data in this copy: O*NET 31.1, Census ACS 2020 to 2024, BLS QCEW 2025, Labor Department filings October 2024 to September 2026, and OFLC wage levels July 2026 to June 2027. Update the wage notes when new levels start on February 9, 2027.
+
 ## Adding a project
 
 Copy one `proj-card` block in the Projects section of `index.html`, then edit the name, description, tags and status. Commit and push; the site redeploys in about a minute.
