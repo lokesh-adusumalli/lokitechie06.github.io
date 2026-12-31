@@ -249,6 +249,7 @@
 ["29540","Lancaster, PA"],
 ["29620","Lansing-East Lansing, MI"],
 ["29700","Laredo, TX"],
+["29740","Las Cruces, NM"],
 ["29820","Las Vegas-Henderson-North Las Vegas, NV"],
 ["29940","Lawrence, KS"],
 ["3000003","Southwest Montana nonmetropolitan area"],
@@ -518,6 +519,5 @@
 ["800001","Eastern and Southern Colorado nonmetropolitan area"],
 ["800002","Southwest Colorado nonmetropolitan area"],
 ["800003","Northwest Colorado nonmetropolitan area"],
-["900001","Connecticut nonmetropolitan area"],
-["29740","Las Cruces, NM"]
+["900001","Connecticut nonmetropolitan area"]
 ]

@@ -1,0 +1,88 @@
+name: Update job map data
+
+# Looks for new government files every Tuesday. If something changed, it rebuilds the data,
+# checks it, and proposes the update. Nothing reaches the site until the proposal is merged.
+
+on:
+  schedule:
+    - cron: "17 10 * * 2"
+  workflow_dispatch:
+    inputs:
+      rebuild:
+        description: Rebuild even if nothing changed
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: job-map-data
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      WORK: ${{ github.workspace }}/../job-map-work
+      GH_TOKEN: ${{ github.token }}
+      BRANCH: job-map-data-update
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: "3.13"
+      - name: Look for new files
+        id: look
+        working-directory: job-map-data
+        run: python sources.py check
+      - name: Download
+        if: steps.look.outputs.changed == 'true' || inputs.rebuild
+        working-directory: job-map-data
+        run: |
+          pip install -r requirements.txt
+          python sources.py download
+      - name: Rebuild
+        if: steps.look.outputs.changed == 'true' || inputs.rebuild
+        working-directory: job-map-data
+        run: |
+          python build_jobs.py
+          python build_places.py
+          python build_filings.py
+      - name: Check
+        if: steps.look.outputs.changed == 'true' || inputs.rebuild
+        working-directory: job-map-data
+        run: |
+          set -o pipefail
+          python check.py | tee "$RUNNER_TEMP/report.md"
+          cat "$RUNNER_TEMP/report.md" >> "$GITHUB_STEP_SUMMARY"
+          python sources.py save
+      - name: Propose the update
+        if: steps.look.outputs.changed == 'true' || inputs.rebuild
+        env:
+          WHAT: ${{ steps.look.outputs.what }}
+        run: |
+          git add -A us-job-map/d job-map-data/sources.json
+          if git diff --cached --quiet; then echo "The data came out the same."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -C "$BRANCH"
+          git commit -q -m "Update job map data"
+          git push -f origin "$BRANCH"
+          { echo "New files: ${WHAT:-none, rebuilt by hand}"; echo; cat "$RUNNER_TEMP/report.md"; echo; echo "Merge to put this on the site."; } > "$RUNNER_TEMP/body.md"
+          if [ -n "$(gh pr list --head "$BRANCH" --state open --json number --jq '.[].number')" ]; then
+            gh pr edit "$BRANCH" --body-file "$RUNNER_TEMP/body.md"
+          elif ! gh pr create --head "$BRANCH" --title "Update job map data" --body-file "$RUNNER_TEMP/body.md"; then
+            # Repositories can bar Actions from opening pull requests. Leave a link instead.
+            { echo "Open the pull request here: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/compare/$BRANCH?expand=1"; echo; cat "$RUNNER_TEMP/body.md"; } > "$RUNNER_TEMP/issue.md"
+            gh issue create --title "Job map data update is ready" --body-file "$RUNNER_TEMP/issue.md"
+          fi
+      - name: Report a problem
+        if: failure()
+        run: |
+          title="Job map data update failed"
+          if [ -z "$(gh issue list --state open --search "\"$title\" in:title" --json number --jq '.[].number')" ]; then
+            gh issue create --title "$title" --body "The site still has the last good data. See what went wrong: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          fi

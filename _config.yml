@@ -13,3 +13,4 @@ defaults:
       layout: note
 exclude:
   - README.md
+  - job-map-data

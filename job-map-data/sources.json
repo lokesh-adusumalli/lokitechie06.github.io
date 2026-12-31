@@ -1,0 +1,87 @@
+{
+ "onet": {
+  "url": "https://www.onetcenter.org/dl_files/database/db_31_1_text.zip",
+  "size": "13184727",
+  "day": "15 Dec 2026"
+ },
+ "perm_2025_q4": {
+  "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/PERM_Disclosure_Data_FY2025_Q4.xlsx",
+  "size": "88753870",
+  "day": "21 Dec 2026"
+ },
+ "perm_2026_q4": {
+  "url": "https://www.dol.gov/media/PERM_Disclosure_Data_FY2026_Q4.xlsx",
+  "size": "106517035",
+  "day": "21 Dec 2026"
+ },
+ "lca_2025_q1": {
+  "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/LCA_Disclosure_Data_FY2025_Q1.xlsx",
+  "size": "87690398",
+  "day": "11 Feb 2025"
+ },
+ "lca_2025_q2": {
+  "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/LCA_Disclosure_Data_FY2025_Q2.xlsx",
+  "size": "106951050",
+  "day": "15 Dec 2025"
+ },
+ "lca_2025_q3": {
+  "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/LCA_Disclosure_Data_FY2025_Q3.xlsx",
+  "size": "143867250",
+  "day": "15 Dec 2025"
+ },
+ "lca_2025_q4": {
+  "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/LCA_Disclosure_Data_FY2025_Q4.xlsx",
+  "size": "79134156",
+  "day": "18 Dec 2025"
+ },
+ "lca_2026_q1": {
+  "url": "https://www.dol.gov/media/LCA_Disclosure_Data_FY2026_Q1.xlsx",
+  "size": "60623403",
+  "day": "12 Nov 2026"
+ },
+ "lca_2026_q2": {
+  "url": "https://www.dol.gov/media/LCA_Disclosure_Data_FY2026_Q2.xlsx",
+  "size": "81161043",
+  "day": "12 Nov 2026"
+ },
+ "lca_2026_q3": {
+  "url": "https://www.dol.gov/media/LCA_Disclosure_Data_FY2026_Q3.xlsx",
+  "size": "122427255",
+  "day": "12 Nov 2026"
+ },
+ "lca_2026_q4": {
+  "url": "https://www.dol.gov/media/LCA_Disclosure_Data_FY2026_Q4.xlsx",
+  "size": "80152538",
+  "day": "12 Nov 2026"
+ },
+ "pw_2025_q4": {
+  "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/PW_Disclosure_Data_FY2025_Q4.xlsx",
+  "size": "222074975",
+  "day": "18 Dec 2025"
+ },
+ "pw_2026_q4": {
+  "url": "https://www.dol.gov/media/PW_Disclosure_Data_FY2026_Q4.xlsx",
+  "size": "198395350",
+  "day": "12 Nov 2026"
+ },
+ "wages": {
+  "url": "https://flag.dol.gov/sites/default/files/wages/OFLC_Wages_2026-27.zip",
+  "size": "12652309",
+  "day": "01 Jul 2026"
+ },
+ "acs": {
+  "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/5YRData/acsdt5y2024-c24010.dat",
+  "size": "245510052",
+  "day": "29 Jan 2026"
+ },
+ "pums": {
+  "url": "https://www2.census.gov/programs-surveys/acs/data/pums/2024/5-Year/csv_pus.zip",
+  "size": "2273780719",
+  "day": "05 Mar 2026"
+ },
+ "qcew": {
+  "url": "https://data.bls.gov/cew/data/api/2025/a/industry/10.csv",
+  "size": "3273494",
+  "day": "21 Aug 2026"
+ }
+}
